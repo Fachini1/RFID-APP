@@ -1,0 +1,31 @@
+com.zebra.rfid.demo.sdksample.app-drawerlayout-1.1.1-0 C:\Users\zamba\.gradle\caches\transforms-4\004a91d40ef674e8a9041881d0892bf9\transformed\drawerlayout-1.1.1\res
+com.zebra.rfid.demo.sdksample.app-navigation-common-2.3.5-1 C:\Users\zamba\.gradle\caches\transforms-4\00c93ab662b74dd907e266e0c03eb29f\transformed\navigation-common-2.3.5\res
+com.zebra.rfid.demo.sdksample.app-transition-1.3.0-2 C:\Users\zamba\.gradle\caches\transforms-4\104153812080858bfbfa5e396cf9aa09\transformed\transition-1.3.0\res
+com.zebra.rfid.demo.sdksample.app-jetified-play-services-basement-17.5.0-3 C:\Users\zamba\.gradle\caches\transforms-4\19c0f21e7b3f9b834004805e03617c6a\transformed\jetified-play-services-basement-17.5.0\res
+com.zebra.rfid.demo.sdksample.app-appcompat-1.3.0-4 C:\Users\zamba\.gradle\caches\transforms-4\454bc0a8f44c9614458ee23501fcde06\transformed\appcompat-1.3.0\res
+com.zebra.rfid.demo.sdksample.app-lifecycle-runtime-2.3.1-5 C:\Users\zamba\.gradle\caches\transforms-4\45a9c2c9a964593e07377c5572435907\transformed\lifecycle-runtime-2.3.1\res
+com.zebra.rfid.demo.sdksample.app-jetified-appcompat-resources-1.3.0-6 C:\Users\zamba\.gradle\caches\transforms-4\495d157b1e8c185318757829e7777b61\transformed\jetified-appcompat-resources-1.3.0\res
+com.zebra.rfid.demo.sdksample.app-core-1.5.0-7 C:\Users\zamba\.gradle\caches\transforms-4\4ba6a63aa6da7aef12c423f3326bb714\transformed\core-1.5.0\res
+com.zebra.rfid.demo.sdksample.app-material-1.4.0-8 C:\Users\zamba\.gradle\caches\transforms-4\65dbb76dd01a6ed2b89f0acd2de265d9\transformed\material-1.4.0\res
+com.zebra.rfid.demo.sdksample.app-media-1.0.0-9 C:\Users\zamba\.gradle\caches\transforms-4\6946d04df8bcbedac369f03292339ce1\transformed\media-1.0.0\res
+com.zebra.rfid.demo.sdksample.app-navigation-ui-2.3.5-10 C:\Users\zamba\.gradle\caches\transforms-4\6f9e11db242c3513d9bd087e3cc018bc\transformed\navigation-ui-2.3.5\res
+com.zebra.rfid.demo.sdksample.app-jetified-play-services-base-17.5.0-11 C:\Users\zamba\.gradle\caches\transforms-4\7368e4063022cffd6f553e4afc9bcf1a\transformed\jetified-play-services-base-17.5.0\res
+com.zebra.rfid.demo.sdksample.app-navigation-fragment-2.3.5-12 C:\Users\zamba\.gradle\caches\transforms-4\7485edc043b2e6c8742e719574a592d8\transformed\navigation-fragment-2.3.5\res
+com.zebra.rfid.demo.sdksample.app-fragment-1.3.4-13 C:\Users\zamba\.gradle\caches\transforms-4\75fdea70f0c269ae4faf4d71af6fc911\transformed\fragment-1.3.4\res
+com.zebra.rfid.demo.sdksample.app-recyclerview-1.2.1-14 C:\Users\zamba\.gradle\caches\transforms-4\8cf8d302cc8eb4f4112b32647cf9e202\transformed\recyclerview-1.2.1\res
+com.zebra.rfid.demo.sdksample.app-constraintlayout-2.0.4-15 C:\Users\zamba\.gradle\caches\transforms-4\8d231151125f080ea5e6f1ae02b74ebe\transformed\constraintlayout-2.0.4\res
+com.zebra.rfid.demo.sdksample.app-jetified-viewpager2-1.0.0-16 C:\Users\zamba\.gradle\caches\transforms-4\a3c38f13664bc9bc750bc9b5d2b7c47c\transformed\jetified-viewpager2-1.0.0\res
+com.zebra.rfid.demo.sdksample.app-coordinatorlayout-1.1.0-17 C:\Users\zamba\.gradle\caches\transforms-4\bc8a089edee3c523a789e6d71136d04a\transformed\coordinatorlayout-1.1.0\res
+com.zebra.rfid.demo.sdksample.app-lifecycle-viewmodel-2.3.1-18 C:\Users\zamba\.gradle\caches\transforms-4\d086f658e3041439f60f64dbffb9da1c\transformed\lifecycle-viewmodel-2.3.1\res
+com.zebra.rfid.demo.sdksample.app-cardview-1.0.0-19 C:\Users\zamba\.gradle\caches\transforms-4\d45ae0677267ac768e93e67f5707fcb7\transformed\cardview-1.0.0\res
+com.zebra.rfid.demo.sdksample.app-jetified-Rfid.AsciiProtocol-4.0.1-release-20 C:\Users\zamba\.gradle\caches\transforms-4\d923983ccdce2e1e3560c8739c4cc662\transformed\jetified-Rfid.AsciiProtocol-4.0.1-release\res
+com.zebra.rfid.demo.sdksample.app-jetified-BarcodeScannerLibrary-21 C:\Users\zamba\.gradle\caches\transforms-4\f307a5a37f611dedee8cded597a57fe9\transformed\jetified-BarcodeScannerLibrary\res
+com.zebra.rfid.demo.sdksample.app-jetified-savedstate-1.1.0-22 C:\Users\zamba\.gradle\caches\transforms-4\f6488bcbe0e55100f82291c5dcffc7f1\transformed\jetified-savedstate-1.1.0\res
+com.zebra.rfid.demo.sdksample.app-navigation-runtime-2.3.5-23 C:\Users\zamba\.gradle\caches\transforms-4\f98aefa8419e7a73c1fe6b40e09decf0\transformed\navigation-runtime-2.3.5\res
+com.zebra.rfid.demo.sdksample.app-pngs-24 D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\build\generated\res\pngs\debug
+com.zebra.rfid.demo.sdksample.app-resValues-25 D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\build\generated\res\resValues\debug
+com.zebra.rfid.demo.sdksample.app-packageDebugResources-26 D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.zebra.rfid.demo.sdksample.app-packageDebugResources-27 D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.zebra.rfid.demo.sdksample.app-debug-28 D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.zebra.rfid.demo.sdksample.app-debug-29 D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\debug\res
+com.zebra.rfid.demo.sdksample.app-main-30 D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\res

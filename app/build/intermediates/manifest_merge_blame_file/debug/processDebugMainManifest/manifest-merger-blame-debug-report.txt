@@ -1,0 +1,99 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.zebra.rfid.demo.sdksample"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="33" />
+10
+11    <uses-permission
+11-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:6:5-68
+12        android:name="android.permission.BLUETOOTH"
+12-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:6:22-65
+13        android:maxSdkVersion="30" />
+13-->[:Rfid.AsciiProtocol-Library] C:\Users\zamba\.gradle\caches\transforms-4\d923983ccdce2e1e3560c8739c4cc662\transformed\jetified-Rfid.AsciiProtocol-4.0.1-release\AndroidManifest.xml:9:9-35
+14    <uses-permission
+14-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:7:5-74
+15        android:name="android.permission.BLUETOOTH_ADMIN"
+15-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:7:22-71
+16        android:maxSdkVersion="30" />
+16-->[:Rfid.AsciiProtocol-Library] C:\Users\zamba\.gradle\caches\transforms-4\d923983ccdce2e1e3560c8739c4cc662\transformed\jetified-Rfid.AsciiProtocol-4.0.1-release\AndroidManifest.xml:12:9-35
+17    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+17-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:8:5-76
+17-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:8:22-73
+18    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+18-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:9:5-73
+18-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:9:22-70
+19    <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE" />
+19-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:10:5-78
+19-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:10:22-75
+20    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+20-->[API3_ZIOTCTRANSPORT-release-2.0.5.238.aar] C:\Users\zamba\.gradle\caches\transforms-4\4a3113e05631666679313d74b90c768a\transformed\jetified-API3_ZIOTCTRANSPORT-release-2.0.5.238\AndroidManifest.xml:7:5-80
+20-->[API3_ZIOTCTRANSPORT-release-2.0.5.238.aar] C:\Users\zamba\.gradle\caches\transforms-4\4a3113e05631666679313d74b90c768a\transformed\jetified-API3_ZIOTCTRANSPORT-release-2.0.5.238\AndroidManifest.xml:7:22-77
+21    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+21-->[BarcodeScannerLibrary.aar] C:\Users\zamba\.gradle\caches\transforms-4\f307a5a37f611dedee8cded597a57fe9\transformed\jetified-BarcodeScannerLibrary\AndroidManifest.xml:9:5-81
+21-->[BarcodeScannerLibrary.aar] C:\Users\zamba\.gradle\caches\transforms-4\f307a5a37f611dedee8cded597a57fe9\transformed\jetified-BarcodeScannerLibrary\AndroidManifest.xml:9:22-78
+22    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+22-->[BarcodeScannerLibrary.aar] C:\Users\zamba\.gradle\caches\transforms-4\f307a5a37f611dedee8cded597a57fe9\transformed\jetified-BarcodeScannerLibrary\AndroidManifest.xml:10:5-79
+22-->[BarcodeScannerLibrary.aar] C:\Users\zamba\.gradle\caches\transforms-4\f307a5a37f611dedee8cded597a57fe9\transformed\jetified-BarcodeScannerLibrary\AndroidManifest.xml:10:22-76
+23
+24    <application
+24-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:11:5-30:19
+25        android:allowBackup="false"
+25-->[BarcodeScannerLibrary.aar] C:\Users\zamba\.gradle\caches\transforms-4\f307a5a37f611dedee8cded597a57fe9\transformed\jetified-BarcodeScannerLibrary\AndroidManifest.xml:14:9-36
+26        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+26-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:16:9-77
+27        android:debuggable="true"
+28        android:extractNativeLibs="false"
+29        android:icon="@mipmap/ic_launcher"
+29-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:12:9-43
+30        android:label="@string/app_name"
+30-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:13:9-41
+31        android:roundIcon="@mipmap/ic_launcher_round"
+31-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:14:9-54
+32        android:supportsRtl="true"
+32-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:15:9-35
+33        android:testOnly="true"
+34        android:theme="@style/Theme.AppTheme" >
+34-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:17:9-46
+35        <activity
+35-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:18:9-29:20
+36            android:name="com.zebra.rfid.demo.sdksample.MainActivity"
+36-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:19:13-41
+37            android:exported="true"
+37-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:23:13-36
+38            android:label="@string/app_name"
+38-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:20:13-45
+39            android:screenOrientation="portrait" >
+39-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:21:13-49
+40            <intent-filter>
+40-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:24:13-28:29
+41                <action android:name="android.intent.action.MAIN" />
+41-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:25:17-69
+41-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:25:25-66
+42
+43                <category android:name="android.intent.category.LAUNCHER" />
+43-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:27:17-77
+43-->D:\Projeto RFID\Penultima Etapa - Funcional\HHSampleApp\src\app\src\main\AndroidManifest.xml:27:27-74
+44            </intent-filter>
+45        </activity>
+46        <activity
+46-->[com.google.android.gms:play-services-base:17.5.0] C:\Users\zamba\.gradle\caches\transforms-4\7368e4063022cffd6f553e4afc9bcf1a\transformed\jetified-play-services-base-17.5.0\AndroidManifest.xml:23:9-26:75
+47            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+47-->[com.google.android.gms:play-services-base:17.5.0] C:\Users\zamba\.gradle\caches\transforms-4\7368e4063022cffd6f553e4afc9bcf1a\transformed\jetified-play-services-base-17.5.0\AndroidManifest.xml:24:13-79
+48            android:exported="false"
+48-->[com.google.android.gms:play-services-base:17.5.0] C:\Users\zamba\.gradle\caches\transforms-4\7368e4063022cffd6f553e4afc9bcf1a\transformed\jetified-play-services-base-17.5.0\AndroidManifest.xml:25:13-37
+49            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+49-->[com.google.android.gms:play-services-base:17.5.0] C:\Users\zamba\.gradle\caches\transforms-4\7368e4063022cffd6f553e4afc9bcf1a\transformed\jetified-play-services-base-17.5.0\AndroidManifest.xml:26:13-72
+50
+51        <meta-data
+51-->[com.google.android.gms:play-services-basement:17.5.0] C:\Users\zamba\.gradle\caches\transforms-4\19c0f21e7b3f9b834004805e03617c6a\transformed\jetified-play-services-basement-17.5.0\AndroidManifest.xml:23:9-25:69
+52            android:name="com.google.android.gms.version"
+52-->[com.google.android.gms:play-services-basement:17.5.0] C:\Users\zamba\.gradle\caches\transforms-4\19c0f21e7b3f9b834004805e03617c6a\transformed\jetified-play-services-basement-17.5.0\AndroidManifest.xml:24:13-58
+53            android:value="@integer/google_play_services_version" />
+53-->[com.google.android.gms:play-services-basement:17.5.0] C:\Users\zamba\.gradle\caches\transforms-4\19c0f21e7b3f9b834004805e03617c6a\transformed\jetified-play-services-basement-17.5.0\AndroidManifest.xml:25:13-66
+54    </application>
+55
+56</manifest>

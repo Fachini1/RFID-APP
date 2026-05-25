@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <TextView
+        android:id="@+id/textrfid"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Aplicativo RFID"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/textViewStatusrfid"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Status: Desconectado"
+        android:textColor="#FF0000" />
+
+    <Button
+        android:id="@+id/scan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:onClick="dispararLaser"
+        android:text="SCAN (BARCODE)" />
+
+    <TextView
+        android:id="@+id/scanResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Aguardando leitura..."
+        android:textAlignment="center"
+        android:padding="4dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/TestButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:onClick="StartInventory"
+            android:text="START INVENTORY" />
+
+        <Button
+            android:id="@+id/TestButton2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:onClick="StopInventory"
+            android:text="STOP INVENTORY" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <EditText
+            android:id="@+id/tagId"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:hint="Tag EPC"
+            android:textSize="14sp" />
+        <EditText
+            android:id="@+id/password"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Pass"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Logs de Leitura:"
+        android:textStyle="bold" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:background="#f0f0f0"
+        android:layout_marginBottom="8dp">
+        <TextView
+            android:id="@+id/edittextrfid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="5dp"
+            android:textColor="#333333" />
+    </ScrollView>
+
+    <EditText
+        android:id="@+id/skuField"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="SKU" />
+
+    <EditText
+        android:id="@+id/productNameField"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nome do Produto"/>
+
+    <EditText
+        android:id="@+id/serialField"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Serial" />
+
+    <Button
+        android:id="@+id/btnWrite"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="GRAVAR TAG"
+        android:onClick="writeTag"/>
+
+    <Button
+        android:id="@+id/btnExport"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="EXPORTAR CSV"
+        android:onClick="exportToCSV"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerTags"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="5dp" />
+
+
+
+</LinearLayout>
